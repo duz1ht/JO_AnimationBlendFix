@@ -1,0 +1,16 @@
+cmake_minimum_required(VERSION 3.15)
+project(JOAnimationBlendFix LANGUAGES CXX)
+if(NOT WIN32 OR NOT CMAKE_SIZEOF_VOID_P EQUAL 4)
+  message(FATAL_ERROR "x86 Windows required")
+endif()
+add_library(winmm SHARED winmm_proxy.cpp animation_blend_fix.cpp on_foot_third_person.cpp winmm.def)
+target_compile_features(winmm PRIVATE cxx_std_17)
+target_compile_definitions(winmm PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX)
+set_property(TARGET winmm PROPERTY MSVC_RUNTIME_LIBRARY "MultiThreaded")
+
+add_executable(animation_blend_fix_test animation_blend_fix_test.cpp)
+target_compile_features(animation_blend_fix_test PRIVATE cxx_std_17)
+target_compile_definitions(animation_blend_fix_test PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX)
+set_property(TARGET animation_blend_fix_test PROPERTY MSVC_RUNTIME_LIBRARY "MultiThreaded")
+
+add_custom_command(TARGET winmm POST_BUILD COMMAND ${CMAKE_COMMAND} -E copy_if_different "${CMAKE_CURRENT_SOURCE_DIR}/winmm.ini" "$<TARGET_FILE_DIR:winmm>/winmm.ini")
