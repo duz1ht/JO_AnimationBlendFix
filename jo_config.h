@@ -8,6 +8,7 @@ struct Settings {
  bool animationBlendInterruption=true;
  bool adaptiveBlendDuration=true;
  bool animationBlendTelemetry=true;
+ bool animationBlendProfiler=false;
  bool onFootThirdPerson=true;
  bool thirdPersonZoom=true;
  bool Adaptive()const{return animationBlendInterruption&&adaptiveBlendDuration;}
@@ -25,6 +26,7 @@ inline Settings Load(const wchar_t* path){
  s.animationBlendInterruption=ReadFlag(path,L"Animation",L"AnimationBlendInterruption",s.animationBlendInterruption);
  s.adaptiveBlendDuration=ReadFlag(path,L"Animation",L"AdaptiveBlendDuration",s.adaptiveBlendDuration);
  s.animationBlendTelemetry=ReadFlag(path,L"Diagnostics",L"AnimationBlendTelemetry",s.animationBlendTelemetry);
+ s.animationBlendProfiler=ReadFlag(path,L"Diagnostics",L"AnimationBlendProfiler",s.animationBlendProfiler);
  s.onFootThirdPerson=ReadFlag(path,L"Camera",L"OnFootThirdPerson",s.onFootThirdPerson);
  s.thirdPersonZoom=ReadFlag(path,L"Camera",L"ThirdPersonZoom",s.thirdPersonZoom);
  return s;

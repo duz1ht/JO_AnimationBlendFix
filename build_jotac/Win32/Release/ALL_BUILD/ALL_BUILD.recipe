@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <ProjectOutputs>
+    <ProjectOutput>
+      <FullPath>C:\Users\DUZ\Desktop\CodeProjects\Delta Force\JO_AnimationBlendFix\build_jotac\Release\ZERO_CHECK</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\Users\DUZ\Desktop\CodeProjects\Delta Force\JO_AnimationBlendFix\build_jotac\Release\animation_blend_fix_test.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\Users\DUZ\Desktop\CodeProjects\Delta Force\JO_AnimationBlendFix\build_jotac\Release\winmm.dll</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\Users\DUZ\Desktop\CodeProjects\Delta Force\JO_AnimationBlendFix\build_jotac\Release\ALL_BUILD</FullPath>
+    </ProjectOutput>
+  </ProjectOutputs>
+  <ContentFiles />
+  <SatelliteDlls />
+  <NonRecipeFileRefs />
+</Project>

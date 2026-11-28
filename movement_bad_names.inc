@@ -55,3 +55,7 @@
     "knife_id.bad",
     "runfastk.bad",
     "runfastw.bad",
+    "c4_runlw.bad",
+    "dive2k.bad",
+    "dive2kl.bad",
+    "dive2kr.bad",

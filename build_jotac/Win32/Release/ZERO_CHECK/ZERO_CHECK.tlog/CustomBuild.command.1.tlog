@@ -1,0 +1,10 @@
+^C:\USERS\DUZ\DESKTOP\CODEPROJECTS\DELTA FORCE\JO_ANIMATIONBLENDFIX\BUILD_JOTAC\CMAKEFILES\90E74E189CFFF329A113772BD501984E\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/DUZ/Desktop/CodeProjects/Delta Force/JO_AnimationBlendFix" "-BC:/Users/DUZ/Desktop/CodeProjects/Delta Force/JO_AnimationBlendFix/build_jotac" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/DUZ/Desktop/CodeProjects/Delta Force/JO_AnimationBlendFix/build_jotac/JOAnimationBlendFix.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
